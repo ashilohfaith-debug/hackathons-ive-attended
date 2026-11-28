@@ -17,6 +17,7 @@
 | S.No. | Hackathon | Organiser | Date | Duration | Team Count | Track | Project | Status |
 |---|---|---|---|---|---|---|---|---|
 | 1. | SIH | Ministry of Education | 2026 | - | 6 | Transportation and Logistics | [BlockTrain](https://github.com/ashilohfaith-debug/Block-Train) | - |
+| 2. | Wispr Flow x Scaler Hackathon | Wispr Flow and Scaler | November 2026 | - | 3 | - | - | - |
 
 <br/>
 
